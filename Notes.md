@@ -10,6 +10,10 @@ Wiki http://www.emacswiki.org/
 (setq ns-command-modifier (quote meta))
 (setq ns-alternate-modifier (quote super))
 ```
+#### Enter backslash instead of Yen symbol
+```elisp
+(define-key global-map [?¥] [?\\])
+```
 
 #### Cask
 http://cask.readthedocs.org/en/latest/
