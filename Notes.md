@@ -1,7 +1,21 @@
 # Notes
 
+## Emacs
+### Links
+Wiki http://www.emacswiki.org/
+
+### Display names of defined colors
+```
+M-x list-colors-display 
+```
+
+
+
 ## MacPorts
+
+### Links
 https://www.macports.org/
+
 ### Uninstall MacPorts
 See https://guide.macports.org/chunked/installing.macports.uninstalling.html
 <!--
