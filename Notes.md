@@ -4,6 +4,12 @@
 ### Links
 Wiki http://www.emacswiki.org/
 
+### Set the behavior of the command and alternate (or option) key
+```
+(setq ns-command-modifier (quote meta))
+(setq ns-alternate-modifier (quote super))
+```
+
 ### Display names of defined colors
 ```
 M-x list-colors-display 
