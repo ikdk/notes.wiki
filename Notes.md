@@ -28,7 +28,7 @@ M-x list-colors-display
 ```
 
 ### Links
-EmacsWiki i http://www.emacswiki.org/
+EmacsWiki http://www.emacswiki.org/
 
 
 ## MacPorts
