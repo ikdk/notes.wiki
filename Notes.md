@@ -13,7 +13,7 @@
 (define-key global-map [?¥] [?\\])
 ```
 
-#### Cask
+### Cask
 http://cask.readthedocs.org/en/latest/
 ```elisp
 (require 'cask "~/.cask/cask.el")
@@ -21,8 +21,7 @@ http://cask.readthedocs.org/en/latest/
 ```
 
 
-#### Functions
-#### Display names of defined colors
+### Display names of defined colors
 ```elisp
 M-x list-colors-display 
 ```
