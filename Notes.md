@@ -3,6 +3,8 @@
 ## Emacs
 
 ### Settings on OS X
+GNU Emacs For Mac OS X http://emacsformacosx.com/
+
 #### Set the behavior of the command and alternate (or option) key
 ```elisp
 (setq ns-command-modifier (quote meta))
