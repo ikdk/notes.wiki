@@ -4,19 +4,27 @@
 ### Links
 Wiki http://www.emacswiki.org/
 
-### Set the behavior of the command and alternate (or option) key
+### Settings
+#### Set the behavior of the command and alternate (or option) key
 ```elisp
 (setq ns-command-modifier (quote meta))
 (setq ns-alternate-modifier (quote super))
 ```
 
-### Display names of defined colors
+#### Cask
+http://cask.readthedocs.org/en/latest/
+```elisp
+(require 'cask "~/.cask/cask.el")
+(cask-initialize)
+```
+
+
+#### Functions
+#### Display names of defined colors
 ```elisp
 M-x list-colors-display 
 ```
 
-### Cask
-http://cask.readthedocs.org/en/latest/
 
 
 ## MacPorts
