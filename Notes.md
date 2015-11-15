@@ -1,8 +1,6 @@
 # Notes
 
 ## Emacs
-### Links
-Wiki http://www.emacswiki.org/
 
 ### Settings on OS X
 #### Set the behavior of the command and alternate (or option) key
@@ -29,6 +27,8 @@ http://cask.readthedocs.org/en/latest/
 M-x list-colors-display 
 ```
 
+### Links
+EmacsWiki i http://www.emacswiki.org/
 
 
 ## MacPorts
