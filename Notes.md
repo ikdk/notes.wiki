@@ -4,7 +4,7 @@
 ### Links
 Wiki http://www.emacswiki.org/
 
-### Settings
+### Settings on OS X
 #### Set the behavior of the command and alternate (or option) key
 ```elisp
 (setq ns-command-modifier (quote meta))
