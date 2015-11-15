@@ -1,8 +1,8 @@
-# メモ書き
+# Notes
 
 ## MacPorts
 https://www.macports.org/
-### MacPortsのアンインストール
+### Uninstall MacPorts
 See https://guide.macports.org/chunked/installing.macports.uninstalling.html
 <!--
 ```
