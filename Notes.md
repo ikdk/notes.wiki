@@ -20,8 +20,9 @@ http://cask.readthedocs.org/en/latest/
 (cask-initialize)
 ```
 
+### Functions
 
-### Display names of defined colors
+#### Display names of defined colors
 ```elisp
 M-x list-colors-display 
 ```
